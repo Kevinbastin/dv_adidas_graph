@@ -1,0 +1,10 @@
+.venv/
+dv1/
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+.env
+.vscode/
+.idea/
+node_modules/
